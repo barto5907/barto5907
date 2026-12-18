@@ -1,4 +1,4 @@
-# Hola, soy Bartolomé 👋
+# Hola, soy Bartolomé
 
 Estudiante de **2º de Desarrollo de Aplicaciones Multiplataforma (DAM)** en Sevilla, con interés en el desarrollo web y de aplicaciones. Busco una empresa donde realizar las **prácticas del curso 2026-27**.
 
@@ -6,9 +6,9 @@ Me gusta llevar un proyecto de principio a fin: desde analizar el problema hasta
 
 ## En lo que trabajo
 
-- 🌐 **[ibericosmacarena.com](https://ibericosmacarena.com)**: web completa de una charcutería de Huelva. Backend con Node.js, Express y PostgreSQL; autenticación con JWT; desplegada con dominio propio.
-- 📱 Proyecto intermodular de 2º DAM: aplicación Android en equipo.
-- ☕ Prácticas de Java con Swing, colecciones, ficheros y MongoDB.
+- [ibericosmacarena.com](https://ibericosmacarena.com): web completa de una charcutería de Huelva. Backend con Node.js, Express y PostgreSQL; autenticación con JWT; desplegada con dominio propio.
+- Proyecto intermodular de 2º DAM: aplicación Android en equipo.
+- Prácticas de Java con Swing, colecciones, ficheros y MongoDB.
 
 ## Tecnologías
 
@@ -26,5 +26,5 @@ Me gusta llevar un proyecto de principio a fin: desde analizar el problema hasta
 
 ## Contacto
 
-- 📧 bartolomeojeda2@gmail.com
-- 💼 [LinkedIn](https://www.linkedin.com/in/bartolomeojeda)
+- [bartolomeojeda2@gmail.com](mailto:bartolomeojeda2@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/bartolomeojeda)
